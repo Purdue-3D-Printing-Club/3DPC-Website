@@ -1,7 +1,7 @@
 {
   "settings": {
     "name": "3DPC Website",
-    "currentPage": "about.html",
+    "currentPage": "index.html",
     "theme": {
       "name": "startm5",
       "title": "StartM5",
